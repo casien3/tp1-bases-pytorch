@@ -45,4 +45,4 @@ Les données MNIST sont téléchargées automatiquement au premier lancement.
 Python 3.11+, PyTorch, torchvision, scikit-learn, matplotlib, NumPy.
 
 ## Étudiant
-Mohamed Alami Assani, 5ᵉ année Génie Informatique, EMSI Casablanca
+Mohamed Alami Hassani, 5ᵉ année Génie Informatique, EMSI Casablanca

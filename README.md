@@ -46,3 +46,19 @@ Python 3.11+, PyTorch, torchvision, scikit-learn, matplotlib, NumPy.
 
 ## Étudiant
 Mohamed Alami Hassani, 5ᵉ année Génie Informatique, EMSI Casablanca
+
+
+## Démonstration
+
+[Ouvrir le notebook avec les résultats et les graphiques](./Activite_Bases_de_Pytorch.ipynb)
+
+Voici quatre résultats d’une exécution enregistrée dans le notebook.
+
+| Démo | Entrée ou action | Résultat observé |
+| --- | --- | --- |
+| Prédiction de salaire | 7 ans d’ancienneté, expertise 4/5 | **14 201,94 DH** estimés |
+| Classification Iris | Mesures de la fleur (en cm) : 5,1 · 3,5 · 1,4 · 0,2 | Espèce prédite : **setosa** |
+| MLP sur MNIST | Évaluer le modèle, puis le recharger | **97,40 %** d’exactitude et prédictions identiques après rechargement |
+| CNN sur MNIST | Évaluer le modèle sur les chiffres manuscrits | **98,85 %** d’exactitude |
+
+Pour la présentation, ouvrir la dernière cellule du notebook. Elle montre dix erreurs du CNN, avec le chiffre réel et la prédiction pour chaque image.
